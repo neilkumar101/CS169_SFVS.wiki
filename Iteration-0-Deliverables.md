@@ -1,7 +1,7 @@
 #Iteration 0 Deliverables
 ## Entry Interview
 [Entry Interview with Customer](https://www.youtube.com/watch?v=ZM15eaDmhJY)
-(This link also available in Project README)
+(This link is also available in Project README)
 ## Lo-fi Mockups
 ![Profile](http://i.imgur.com/aNJWjsel.jpg)
 ![LogIn](http://i.imgur.com/aeyHFQll.jpg)

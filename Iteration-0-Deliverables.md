@@ -10,4 +10,4 @@
 ![AdminPage](http://i.imgur.com/otIuk4al.jpg)
 
 ## Pivotal Tracker Project
-![User stories on pivotal tracker](https://www.pivotaltracker.com/n/projects/1283294)
+[User stories on pivotal tracker](https://www.pivotaltracker.com/n/projects/1283294)

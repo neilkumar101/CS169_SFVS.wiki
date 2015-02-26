@@ -9,7 +9,7 @@
 ![Questionnaire](http://i.imgur.com/Py23eEOl.jpg)
 ![AdminPage](http://i.imgur.com/otIuk4al.jpg)
 
-## Pivotal Tracker Project
+## User Stories
 [User stories on pivotal tracker](https://www.pivotaltracker.com/n/projects/1283294)
 
 ## Tests
@@ -20,3 +20,5 @@ We currently have 5 different cucumber feature tests:
 - Register New User
 - Questionnaire
 - View Profile
+
+Each of the cucumber feature tests contain multiple scenarios.

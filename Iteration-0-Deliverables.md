@@ -15,10 +15,10 @@
 ## Tests
 
 We currently have 5 different cucumber feature tests:
-- Display Members
-- Login
-- Register New User
-- Questionnaire
-- View Profile
+- [Display Members] (https://raw.githubusercontent.com/neilkumar101/CS169_SFVS/cucumber_features/display_member_list.feature)
+- [Login](https://raw.githubusercontent.com/neilkumar101/CS169_SFVS/cucumber_features/login.feature)
+- [Register New User](https://raw.githubusercontent.com/neilkumar101/CS169_SFVS/cucumber_features/register_new_user.feature)
+- [Questionnaire](https://raw.githubusercontent.com/neilkumar101/CS169_SFVS/cucumber_features/questionnaire_for_attendee_type.feature)
+- [View Profile](https://raw.githubusercontent.com/neilkumar101/CS169_SFVS/cucumber_features/view_profile_page.feature)
 
 Each of the cucumber feature tests contain multiple scenarios.

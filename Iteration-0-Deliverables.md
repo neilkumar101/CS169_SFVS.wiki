@@ -11,3 +11,12 @@
 
 ## Pivotal Tracker Project
 [User stories on pivotal tracker](https://www.pivotaltracker.com/n/projects/1283294)
+
+## Tests
+
+We currently have 5 different cucumber feature tests:
+- Display Members
+- Login
+- Register New User
+- Questionnaire
+- View Profile

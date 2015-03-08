@@ -7,10 +7,10 @@ user if empty or a bad user if nil. Look at `spec/controllers/home_controller_sp
 is for individual tests.
 
 ## login_user/login_admin
-These functions use before(:each) so they should be used for a test scenerio instead. It creates factory girl objects with a valid email, password, and admin status. To access the objects created, they are stored in the class variable @user and @admin.
+These functions use before(:each) so they should be used for a test scenerio instead. It uses factory girl to create valid user objects. To access the objects created, they are stored in the class variable @user and @admin.
 
 ## Factory Girl
-The definitions for a user object or an admin object are defined in `spec/factories.rb`.
+The definitions for a user object or an admin object are defined in `spec/factories.rb`. Currently, objects are made with a valid email, password, and admin status.
 
 ### Source
 - https://github.com/plataformatec/devise/wiki/How-To:-Test-controllers-with-Rails-3-and-4-%28and-RSpec%29

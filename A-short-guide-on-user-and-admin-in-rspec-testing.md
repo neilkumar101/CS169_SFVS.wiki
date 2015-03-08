@@ -1,4 +1,3 @@
-# User objects for rspec testing guide
 There are three main functions to make valid users in rspec testing. They are located in the file `spec/support/controller_macros.rb`. 
 
 ## sign_in

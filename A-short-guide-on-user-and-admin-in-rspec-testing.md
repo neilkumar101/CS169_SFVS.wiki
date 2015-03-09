@@ -1,15 +1,18 @@
-There are three main functions to make valid users in rspec testing. They are located in the file `spec/support/controller_macros.rb`. 
+There are three main functions to make valid users in rspec testing. They are located in the file `spec/support/controller_macros.rb`. The types are `:user` and `:admin` for all functions.
 
-## sign_in
+## sign_in(user = double('user'))
 A simple sign in method to create a fake user object. It takes in nil or empty params and returns a signed in
 user if empty or a bad user if nil. Look at `spec/controllers/home_controller_spec.rb` for usage. This function
-is for individual tests.
+is for individual tests. Usually, you would use make_a_member instead.
 
-## login_user/login_admin
-These functions use before(:each) so they should be used for a test scenerio instead. It uses factory girl to create valid user objects. To access the objects created, they are stored in the class variable @user and @admin.
+## make_a_member(type = :user, member_attributes = nil)
+Built on top of `sign_in`, the func uses factory_girl and builds a real user object, maps it to devise, and signs it in. It also takes in a hash of specific attributes for the object. Ex. `admin_obj = make_a_member(:admin, :email => 'admin@mail.com')`
+
+## login(type = :user)
+This function uses before(:each), so they should be used for a test group instead. It is a quick way to make user objects for each test. They are stored in the class variable @user and @admin. Look at `spec/controllers/admin/admin_controller_spec.rb` for usage.
 
 ## Factory Girl
-The definitions for a user object or an admin object are defined in `spec/factories.rb`. Currently, objects are made with a valid email, password, and admin status.
+The definitions are defined in `spec/factories.rb`. Currently, objects are made with an email, password, password_confirmation and admin status.
 
 ### Source
 - https://github.com/plataformatec/devise/wiki/How-To:-Test-controllers-with-Rails-3-and-4-%28and-RSpec%29

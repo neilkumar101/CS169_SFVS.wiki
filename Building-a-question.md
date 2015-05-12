@@ -1,0 +1,1 @@
+The difference in Statement is that it is just a description. Textbox will make a small textbox. Message types will create a text area that users can drag to make bigger. Messages are basically bigger textboxes.
